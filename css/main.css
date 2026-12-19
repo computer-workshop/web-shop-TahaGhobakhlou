@@ -10,6 +10,11 @@
 body{
     font-size: 16px;
     margin: 0px;
+    background-image: url("file_00000000d48482108212b0cdb66ddb8c.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }
 a{
     text-decoration: none; // removing underline

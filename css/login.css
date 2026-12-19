@@ -1,0 +1,79 @@
+body {
+    background-image: url("file_00000000d48482108212b0cdb66ddb8c.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.login-box{
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.login-box .login{
+
+    width: 400px;
+    height: 400px;
+    background-color: rgba(128, 128, 128, 0.9);
+    border: 1px solid black;
+    border-radius: 40px;
+}
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.choose{
+    display: flex;
+    justify-content: space-around;
+}
+#a , #b {
+    width: 20%;
+    margin-top: 40px;
+    padding: 5px;
+    background-color: white;
+    border: 1px solid white;
+    border-radius: 8px ;
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+    box-shadow: 1px 1px 5px rgb(0, 0, 0);
+    text-align: center;
+    
+}
+#a:hover{
+    transition: all 0.4s ease-in-out;
+    width: 30%;
+}
+#b:hover{
+    transition: all 0.4s ease-in-out;
+    width: 30%;
+}
+.identify{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: bold;
+
+}
+.identify input{
+    width: 50%;
+    height: 30px;
+    border-bottom:2px solid black ;
+    border-left:2px solid black ;
+    border-right:2px solid black ;
+    border-top: none ;
+    border-radius: 10px;
+}
+.identify {
+    margin-top: 20%;
+}
+.identify input:hover{
+    transition: all 0.4s ease-in-out;
+    width: 60%;
+    
+}
