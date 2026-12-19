@@ -282,6 +282,7 @@ main .products .mashin {
    padding: 10px;
    font-size: 30px;
    transition: all 0.6s ease-in-out;
+   margin-bottom: 5px;
 }
 .sabad:hover {
     
@@ -289,12 +290,152 @@ main .products .mashin {
     color: rgb(255, 242, 0);
 }
 .sabad i{
-
+    font-size: 20px;
 }
 .end{
+    padding: 10px;
     color: white;
     background-color: #551A8B;
     border: 1px solid #551A8B  ;
     border-radius: 10px;
     height: auto 100%;
+}
+#offer{
+    text-align: center;
+}
+#offer h3{
+    text-decoration: line-through;
+}
+
+.special {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+
+    background: #551A8B ;
+    padding: 35px;
+    border-radius: 15px;
+    margin: 40px auto;
+    box-shadow: 15px 5px 35px gold;
+    direction: rtl;
+}
+
+.special-info {
+    flex: 1;
+}
+
+.offer {
+    background: #a63d32;
+    color: white;
+    padding: 7px 15px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+.special h2 {
+    color: white;
+    margin-top: 25px;
+}
+
+.special h3 {
+    font-size: 27px;
+    color: white;
+}
+.special h4{
+    color: white;
+}
+.special p {
+    color: white;
+}
+
+.price {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.price del {
+    color: #888;
+}
+
+.price strong {
+    color: #a63d32;
+    font-size: 25px;
+}
+
+.price span {
+    background: #dcebdc;
+    color: #28743a;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.timer {
+    display: flex;
+    gap: 12px;
+    margin: 15px 0 25px;
+}
+
+.timer div {
+    background: #292929;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.timer span {
+    font-size: 25px;
+    font-weight: bold;
+    font-family: monospace;
+}
+
+.timer small {
+    color: #bbb;
+}
+
+.offer-btn {
+    display: inline-block;
+    background: #292929;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.offer-btn:hover {
+    background: #a63d32;
+    transform: translateY(-4px);
+}
+
+.special-image {
+    flex: 1;
+}
+
+.special-image img {
+    width: 60%;
+    height: 300px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+@media (max-width: 700px) {
+    .special {
+        flex-direction: column;
+    }
+
+    .special-image {
+        width: 100%;
+    }
+
+    .timer div {
+        flex: 1;
+        padding: 10px;
+    }
 }
